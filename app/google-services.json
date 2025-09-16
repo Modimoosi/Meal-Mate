@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1000018718001",
+    "project_id": "meal-mate-f1c8f",
+    "storage_bucket": "meal-mate-f1c8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000018718001:android:85f2981224b60d05429410",
+        "android_client_info": {
+          "package_name": "com.modkgosiemangapps.mealmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
